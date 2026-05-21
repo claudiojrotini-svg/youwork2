@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="YOUWORK — A plataforma inteligente que conecta pessoas a profissionais e empresas com IA, rapidez e confiança."/>
+  <meta property="og:title" content="YOUWORK — O futuro dos serviços locais"/>
+  <meta property="og:description" content="Encontre soluções locais com inteligência."/>
+  <meta property="og:type" content="website"/>
+  <title>YOUWORK — O futuro dos serviços locais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="particles" aria-hidden="true"></div>
+
+<header id="yw-header">
+  <div class="hdr-inner">
+
+    <div class="hdr-logo-wrap">
+      <div class="hdr-logo" data-page="home" style="cursor: pointer;">YOU<span>WORK</span></div>
+      <div class="logo-tooltip" role="tooltip">
+        <strong>Soluções locais, inteligência real.</strong>
+        <p>Conectando pessoas a profissionais com tecnologia, rapidez e confiança.</p>
+      </div>
+    </div>
+
+    <div class="hdr-search-wrap">
+      <div class="hdr-search" id="hdrSearchBox">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none" aria-hidden="true">
+          <circle cx="6.5" cy="6.5" r="5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10.5 10.5L13 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <input
+          id="hdrSearchInput"
+          type="text"
+          placeholder="Buscar profissionais, serviços ou soluções..."
+          autocomplete="off"
+          aria-label="Campo de busca"
+          aria-controls="hdrAutoComplete"
+          aria-autocomplete="list"
+        />
+      </div>
+      <div class="hdr-autocomplete" id="hdrAutoComplete" role="listbox" aria-label="Sugestões de busca"></div>
+    </div>
+
+    <nav class="hdr-nav" aria-label="Navegação principal">
+      <a href="#home"          data-page="home">Início</a>
+      <a href="#buscar"        data-page="buscar">Encontrar</a>
+      <a href="#oferecer"      data-page="oferecer">Oferecer</a>
+      <a href="#empresas"      data-page="empresas">Empresas</a>
+      <a href="#planos"        data-page="planos">Planos</a>
+      <a href="#ia"            data-page="ia">IA</a>
+    </nav>
+
+    <div class="hdr-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">🌙</button>
+      <a href="#login" class="btn btn-outline btn-sm" data-page="login">Entrar</a>
+      <a href="#cadastro" class="btn btn-primary btn-sm" data-page="cadastro">Começar agora</a>
+      <button class="hdr-toggle" id="hdrToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="hdr-mobile" id="hdrMobile" aria-hidden="true">
+    <a href="#home"     data-page="home">Início</a>
+    <a href="#buscar"   data-page="buscar">Encontrar serviços</a>
+    <a href="#oferecer" data-page="oferecer">Oferecer serviços</a>
+    <a href="#empresas" data-page="empresas">Empresas</a>
+    <a href="#planos"   data-page="planos">Planos</a>
+    <a href="#ia"       data-page="ia">IA Inteligente</a>
+    <a href="#login"    data-page="login">Entrar</a>
+    <a href="#cadastro" class="btn btn-primary" data-page="cadastro">Começar agora</a>
+  </div>
+</header>
+
+<div id="page-home" class="page active">
+
+  <section class="hero-wrap" id="home">
+    <div class="hero-blob hblob1" aria-hidden="true"></div>
+    <div class="hero-blob hblob2" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-left" data-reveal>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Plataforma inteligente · 2026
+        </div>
+
+        <h1 class="hero-title">
+          Encontre soluções<br>locais com
+          <span class="text-grad">inteligência.</span>
+        </h1>
+
+        <p class="hero-sub">
+          A plataforma que conecta pessoas, profissionais e empresas com rapidez, confiança e tecnologia.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#buscar" class="btn btn-primary btn-lg" data-page="buscar">
+            Encontrar soluções
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#oferecer" class="btn btn-outline btn-lg" data-page="oferecer">Quero oferecer serviços</a>
+        </div>
+
+        <div class="hero-pills">
+          <span class="hero-pill-label">Popular:</span>
+          <button class="hero-pill" onclick="goSearch('Eletricista')">⚡ Eletricista</button>
+          <button class="hero-pill" onclick="goSearch('Designer')">🎨 Designer</button>
+          <button class="hero-pill" onclick="goSearch('Psicólogo')">🧠 Psicólogo</button>
+          <button class="hero-pill" onclick="goSearch('Programador')">💻 Dev</button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num" data-target="12" data-suffix="k+">0</span>
+            <span class="stat-lbl">Profissionais</span>
+          </div>
+          <div class="stat-div" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="98" data-suffix="%">0</span>
+            <span class="stat-lbl">Satisfação</span>
+          </div>
+          <div class="stat-div" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num">4 min</span>
+            <span class="stat-lbl">Tempo médio</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" data-reveal data-delay="200">
+        <div class="hero-mockup-wrap">
+          <div class="float-chip chip-t" aria-hidden="true">
+            <div class="chip-dot chip-green"></div>
+            <div>
+              <div class="chip-lbl">Novo contrato</div>
+              <div class="chip-val">R$ 580 · Agora</div>
+            </div>
+          </div>
+          <div class="float-chip chip-b" aria-hidden="true">
+            <div class="chip-dot chip-orange"></div>
+            <div>
+              <div class="chip-lbl">Avaliação recebida</div>
+              <div class="chip-val">⭐ 5.0 · "Excelente!"</div>
+            </div>
+          </div>
+
+          <div class="app-frame">
+            <div class="app-bar">
+              <div class="app-dots">
+                <span class="d-r"></span><span class="d-y"></span><span class="d-g"></span>
+              </div>
+              <div class="app-url">youwork.com.br/buscar</div>
+            </div>
+            <div class="app-body">
+              <div class="mini-map" aria-label="Mapa de profissionais próximos">
+                <svg width="100%" height="90" viewBox="0 0 440 90" preserveAspectRatio="none">
+                  <rect width="440" height="90" fill="var(--bg-subtle)"/>
+                  <line x1="0" y1="22" x2="440" y2="22" stroke="var(--border)" stroke-width=".8"/>
+                  <line x1="0" y1="45" x2="440" y2="45" stroke="var(--border)" stroke-width=".8"/>
+                  <line x1="0" y1="68" x2="440" y2="68" stroke="var(--border)" stroke-width=".8"/>
+                  <circle cx="160" cy="45" r="13" fill="rgba(249,115,22,.14)" stroke="#F97316" stroke-width="1.5"/>
+                  <circle cx="160" cy="45" r="4.5" fill="#F97316"/>
+                  <circle cx="270" cy="28" r="7"  fill="rgba(249,115,22,.1)"  stroke="#F97316" stroke-width="1"/>
+                  <circle cx="270" cy="28" r="2.5" fill="#F97316"/>
+                  <circle cx="90"  cy="65" r="7"  fill="rgba(249,115,22,.1)"  stroke="#F97316" stroke-width="1"/>
+                  <circle cx="90"  cy="65" r="2.5" fill="#F97316"/>
+                </svg>
+              </div>
+              <div class="m-search-row">
+                <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true">
+                  <circle cx="5.5" cy="5.5" r="4" stroke="#9CA3AF" stroke-width="1.5"/>
+                  <path d="M8.5 8.5L11 11" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>Eletricista próximo...</span>
+                <span class="m-search-ai">IA</span>
+              </div>
+              <div class="m-tags">
+                <span class="m-tag active">Elétrica</span>
+                <span class="m-tag">Design</span>
+                <span class="m-tag">TI</span>
+                <span class="m-tag">Saúde</span>
+              </div>
+              <div class="m-results">
+                <div class="m-card">
+                  <div class="m-av" style="background:linear-gradient(135deg,#667eea,#764ba2)">RS</div>
+                  <div style="flex:1;min-width:0">
+                    <div class="m-av-name">Ricardo Silva</div>
+                    <div class="m-av-meta"><span class="m-av-star">★ 4.9</span> · 1.2km · 5min</div>
+                  </div>
+                  <button class="m-btn">Contratar</button>
+                </div>
+                <div class="m-card">
+                  <div class="m-av" style="background:linear-gradient(135deg,#f093fb,#f5576c)">AO</div>
+                  <div style="flex:1;min-width:0">
+                    <div class="m-av-name">Ana Oliveira</div>
+                    <div class="m-av-meta"><span class="m-av-star">★ 5.0</span> · 0.8km · 3min</div>
+                  </div>
+                  <button class="m-btn">Contratar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-bar" aria-label="Diferenciais">
+    <div class="trust-track">
+      <span>✦ Profissionais verificados</span><span>✦ Pagamento seguro</span>
+      <span>✦ IA proprietária</span><span>✦ Suporte 24/7</span>
+      <span>✦ Avaliações reais</span><span>✦ Cobertura nacional</span>
+      <span>✦ Sem taxas ocultas</span><span>✦ Contratação em minutos</span>
+      <span>✦ Profissionais verificados</span><span>✦ Pagamento seguro</span>
+      <span>✦ IA proprietária</span><span>✦ Suporte 24/7</span>
+      <span>✦ Avaliações reais</span><span>✦ Cobertura nacional</span>
+      <span>✦ Sem taxas ocultas</span><span>✦ Contratação em minutos</span>
+    </div>
+  </div>
+
+  <section class="sec-how" id="como-funciona">
+    <div class="container">
+      <div class="sec-header" data-reveal>
+        <div class="sec-label">Como funciona</div>
+        <h2 class="sec-title">Simples, rápido e inteligente.</h2>
+        <p class="sec-sub">Três passos para conectar você às melhores soluções locais com tecnologia e confiança.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" data-reveal data-delay="0">
+          <div class="step-num">01</div>
+          <h3 class="step-title">Busque</h3>
+          <p class="step-desc">Encontre profissionais próximos em segundos com nossa busca inteligente potencializada por IA.</p>
+        </div>
+        <div class="step-conn" aria-hidden="true">→</div>
+        <div class="step-card" data-reveal data-delay="140">
+          <div class="step-num">02</div>
+          <h3 class="step-title">Conecte</h3>
+          <p class="step-desc">Converse diretamente com o profissional e receba suporte inteligente durante todo o processo.</p>
+        </div>
+        <div class="step-conn" aria-hidden="true">→</div>
+        <div class="step-card" data-reveal data-delay="280">
+          <div class="step-num">03</div>
+          <h3 class="step-title">Resolva</h3>
+          <p class="step-desc">Contrate com confiança total e acompanhe tudo em tempo real com transparência.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-ia" id="ia">
+    <div class="ia-grid-bg" aria-hidden="true"></div>
+    <div class="ia-glow" aria-hidden="true"></div>
+    <div class="container ia-inner">
+      <div class="ia-left" data-reveal>
+        <div class="sec-label lgt">IA da YOUWORK</div>
+        <h2 class="sec-title lgt">Uma IA criada para impulsionar profissionais.</h2>
+        <p class="sec-sub lgt">Seu copiloto inteligente para crescer, automatizar e dominar o mercado local.</p>
+        <div class="ia-feats">
+          <div class="ia-feat">
+            <div class="ia-feat-dot"></div>
+            <div><div class="ia-feat-ttl">Anúncios automáticos</div><div class="ia-feat-dsc">IA cria e otimiza seus anúncios</div></div>
+          </div>
+          <div class="ia-feat">
+            <div class="ia-feat-dot"></div>
+            <div><div class="ia-feat-ttl">Precificação inteligente</div><div class="ia-feat-dsc">Preços baseados no mercado local</div></div>
+          </div>
+          <div class="ia-feat">
+            <div class="ia-feat-dot"></div>
+            <div><div class="ia-feat-ttl">Respostas automáticas</div><div class="ia-feat-dsc">Atendimento 24h personalizado</div></div>
+          </div>
+          <div class="ia-feat">
+            <div class="ia-feat-dot"></div>
+            <div><div class="ia-feat-ttl">Agenda inteligente</div><div class="ia-feat-dsc">Compromissos organizados por IA</div></div>
+          </div>
+          <div class="ia-feat">
+            <div class="ia-feat-dot"></div>
+            <div><div class="ia-feat-ttl">Marketing automático</div><div class="ia-feat-dsc">Campanhas gerenciadas por IA</div></div>
+          </div>
+          <div class="ia-feat">
+            <div class="ia-feat-dot"></div>
+            <div><div class="ia-feat-ttl">Análise de desempenho</div><div class="ia-feat-dsc">Insights e relatórios inteligentes</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="ia-right" data-reveal data-delay="200">
+        <div class="ia-term">
+          <div class="ia-term-bar">
+            <div class="ia-dots">
+              <span style="background:#FF5F57"></span>
+              <span style="background:#FEBC2E"></span>
+              <span style="background:#28C840"></span>
+            </div>
+            <span class="ia-term-ttl">YOUWORK IA — Painel do Profissional</span>
+          </div>
+          <div class="ia-term-body">
+            <div class="ia-line">
+              <span class="ia-prompt">▸</span>
+              <span class="ia-txt">Analisando perfil<span class="ia-chip">Ricardo S.</span></span>
+            </div>
+            <div class="ia-line d1">
+              <span class="ia-prompt">▸</span>
+              <span class="ia-txt">4 novas oportunidades próximas identificadas</span>
+            </div>
+            <div class="ia-line d2">
+              <span class="ia-prompt">▸</span>
+              <span class="ia-txt">Anúncio otimizado gerado<span class="ia-chip ia-chip-g">novo</span></span>
+            </div>
+            <div class="ia-report">
+              <div class="ia-rep-ttl">📊 Relatório semanal</div>
+              <div class="ia-rep-row"><span>Visualizações</span><strong>+340%</strong></div>
+              <div class="ia-rep-row"><span>Novos contratos</span><strong>+14</strong></div>
+              <div class="ia-rep-row"><span>Avaliação média</span><strong>4.9 ⭐</strong></div>
+              <div class="ia-rep-row"><span>Receita estimada</span><strong>R$ 4.800</strong></div>
+            </div>
+            <div class="ia-line d3">
+              <span class="ia-prompt" style="color:#10B981">▸</span>
+              <span style="color:#6B7280">Aguardando próxima ação<span class="ia-cursor"></span></span>
+            </div>
+          </div>
+        </div>
+        <div class="ia-stats">
+          <div class="ia-stat"><div class="ia-stat-num">+340%</div><div class="ia-stat-lbl">Visualizações</div></div>
+          <div class="ia-stat"><div class="ia-stat-num">R$4.8k</div><div class="ia-stat-lbl">Esta semana</div></div>
+          <div class="ia-stat"><div class="ia-stat-num">4.9 ⭐</div><div class="ia-stat-lbl">Avaliação</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-benefits" id="oferecer-home">
+    <div class="container">
+      <div class="sec-header" data-reveal>
+        <div class="sec-label">Para profissionais</div>
+        <h2 class="sec-title">Cresça com a YOUWORK.</h2>
+        <p class="sec-sub">Ferramentas inteligentes para expandir seu negócio local.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card" data-reveal data-delay="0">
+          <div class="benefit-icon">👥</div>
+          <div class="benefit-num">+300%</div>
+          <h3 class="benefit-ttl">Mais clientes</h3>
+          <p class="benefit-dsc">Aumento médio nos primeiros 60 dias com IA de captação ativa.</p>
+        </div>
+        <div class="benefit-card" data-reveal data-delay="80">
+          <div class="benefit-icon">⚙️</div>
+          <div class="benefit-num">10h/sem</div>
+          <h3 class="benefit-ttl">Gestão simplificada</h3>
+          <p class="benefit-dsc">Horas economizadas com automação inteligente de tarefas.</p>
+        </div>
+        <div class="benefit-card" data-reveal data-delay="160">
+          <div class="benefit-icon">⭐</div>
+          <div class="benefit-num">4.9/5</div>
+          <h3 class="benefit-ttl">Reputação sólida</h3>
+          <p class="benefit-dsc">Sistema de avaliações verificadas que constrói credibilidade real.</p>
+        </div>
+        <div class="benefit-card" data-reveal data-delay="240">
+          <div class="benefit-icon">🤖</div>
+          <div class="benefit-num">24/7</div>
+          <h3 class="benefit-ttl">Automação total</h3>
+          <p class="benefit-dsc">Atendimento e agenda funcionando enquanto você foca no trabalho.</p>
+        </div>
+        <div class="benefit-card" data-reveal data-delay="320">
+          <div class="benefit-icon">💳</div>
+          <div class="benefit-num">D+1</div>
+          <h3 class="benefit-ttl">Pagamentos rápidos</h3>
+          <p class="benefit-dsc">Receba no próximo dia útil, sem burocracia.</p>
+        </div>
+        <div class="benefit-card" data-reveal data-delay="400">
+          <div class="benefit-icon">📈</div>
+          <div class="benefit-num">∞</div>
+          <h3 class="benefit-ttl">Crescimento contínuo</h3>
+          <p class="benefit-dsc">IA que aprende e otimiza suas estratégias constantemente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-compare">
+    <div class="container">
+      <div class="sec-header" data-reveal>
+        <div class="sec-label">Diferencial</div>
+        <h2 class="sec-title">Por que a YOUWORK é diferente.</h2>
+        <p class="sec-sub">Comparado às plataformas tradicionais, a experiência é outra.</p>
+      </div>
+      <div class="cmp-table" data-reveal data-delay="100">
+        <div class="cmp-head">
+          <div class="ch ch-feat">Recurso</div>
+          <div class="ch ch-yw">YOUWORK</div>
+          <div class="ch">Outras plataformas</div>
+        </div>
+        <div class="cmp-row"><div class="cr cr-feat">IA integrada ao perfil</div><div class="cr"><span class="cr-yes">✓</span> Incluso</div><div class="cr"><span class="cr-no">✗</span> Não tem</div></div>
+        <div class="cmp-row"><div class="cr cr-feat">Foco em serviços locais</div><div class="cr"><span class="cr-yes">✓</span> Nativo</div><div class="cr"><span class="cr-no">✗</span> Genérico</div></div>
+        <div class="cmp-row"><div class="cr cr-feat">Crescimento profissional guiado</div><div class="cr"><span class="cr-yes">✓</span> IA orienta</div><div class="cr"><span class="cr-no">✗</span> Manual</div></div>
+        <div class="cmp-row"><div class="cr cr-feat">Suporte inteligente 24h</div><div class="cr"><span class="cr-yes">✓</span> Sempre online</div><div class="cr"><span class="cr-no">✗</span> Limitado</div></div>
+        <div class="cmp-row"><div class="cr cr-feat">Marketing automático</div><div class="cr"><span class="cr-yes">✓</span> Sem custo extra</div><div class="cr"><span class="cr-no">✗</span> Pago à parte</div></div>
+        <div class="cmp-row"><div class="cr cr-feat">Experiência premium</div><div class="cr"><span class="cr-yes">✓</span> Design moderno</div><div class="cr"><span class="cr-no">✗</span> Complexa</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-test">
+    <div class="container">
+      <div class="sec-header" data-reveal>
+        <div class="sec-label">Depoimentos</div>
+        <h2 class="sec-title">Quem já usa, aprova.</h2>
+      </div>
+      <div class="test-grid">
+        <div class="test-card" data-reveal data-delay="0">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">"A YOUWORK transformou meu negócio. A IA criou meus anúncios e triplicou meus clientes em dois meses. É como ter um assistente trabalhando 24h por mim."</p>
+          <div class="test-author">
+            <div class="test-av" style="background:linear-gradient(135deg,#667eea,#764ba2)">RF</div>
+            <div><div class="test-name">Roberto Figueiredo</div><div class="test-role">Eletricista · São Paulo, SP</div></div>
+          </div>
+        </div>
+        <div class="test-card" data-reveal data-delay="120">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">"Em 4 minutos tinha um especialista confiável em casa. A experiência é completamente diferente de qualquer outra plataforma que já usei."</p>
+          <div class="test-author">
+            <div class="test-av" style="background:linear-gradient(135deg,#f093fb,#f5576c)">CM</div>
+            <div><div class="test-name">Carla Menezes</div><div class="test-role">Usuária · Curitiba, PR</div></div>
+          </div>
+        </div>
+        <div class="test-card" data-reveal data-delay="240">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-text">"A IA de precificação me ajudou a cobrar o preço justo. Em 3 meses aumentei minha renda em 70% sem trabalhar mais horas."</p>
+          <div class="test-author">
+            <div class="test-av" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">LR</div>
+            <div><div class="test-name">Luís Rodrigues</div><div class="test-role">Designer · Belo Horizonte, MG</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-cta">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <div class="cta-inner" data-reveal>
+      <div class="sec-label lgt" style="justify-content:center">Comece hoje</div>
+      <h2 class="cta-title">O futuro dos serviços<br>começa agora.</h2>
+      <p class="cta-sub">Junte-se a mais de 12.000 profissionais e usuários que já escolheram uma forma mais inteligente de trabalhar e contratar.</p>
+      <div class="cta-btns">
+        <a href="#buscar" class="btn btn-primary btn-xl" data-page="buscar">Encontrar soluções</a>
+        <a href="#cadastro" class="btn btn-ghost btn-xl" data-page="cadastro">Entrar para YOUWORK</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">YOU<span>WORK</span></div>
+        <p class="footer-tag">O futuro dos serviços locais.</p>
+      </div>
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="#privacidade">Privacidade</a>
+        <a href="#termos">Termos</a>
+        <a href="#contato">Contato</a>
+        <a href="#carreiras">Carreiras</a>
+        <a href="#instagram" aria-label="Instagram">Instagram</a>
+        <a href="#linkedin" aria-label="LinkedIn">LinkedIn</a>
+      </nav>
+      <div class="footer-copy">© 2026 YOUWORK. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+</div><div id="page-buscar" class="page">
+  <div style="padding-top:68px;min-height:100vh;background:var(--bg)">
+    <section class="sec-search">
+      <div class="container">
+        <div class="sec-header" data-reveal>
+          <div class="sec-label">Busca inteligente</div>
+          <h2 class="sec-title">Encontre o profissional certo.</h2>
+          <p class="sec-sub">Nossa IA conecta você ao profissional ideal, no momento certo, perto de você.</p>
+        </div>
+
+        <div class="big-search-wrap" data-reveal data-delay="100">
+          <div class="big-search">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="6.5" stroke="#9CA3AF" stroke-width="1.5"/>
+              <path d="M14 14L17 17" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            <input id="mainSearchInput" type="text" placeholder="Ex: preciso de um eletricista urgente..." autocomplete="off" aria-label="Buscar profissionais"/>
+            <button class="btn btn-primary big-search-btn" onclick="doSearch()" aria-label="Buscar">Buscar</button>
+          </div>
+        </div>
+
+        <div class="view-toggle-wrap" data-reveal data-delay="120">
+          <div class="view-toggle">
+            <button class="vt-btn active" id="btnViewGrid">Grelha</button>
+            <button class="vt-btn" id="btnViewMap">Mapa Local</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" data-reveal data-delay="150">
+          <button class="filter-btn active" onclick="filterProfessionals(this,'todos')">Todos</button>
+          <button class="filter-btn" onclick="filterProfessionals(this,'eletricista')">⚡ Eletricista</button>
+          <button class="filter-btn" onclick="filterProfessionals(this,'designer')">🎨 Designer</button>
+          <button class="filter-btn" onclick="filterProfessionals(this,'psicólogo')">🧠 Psicólogo</button>
+          <button class="filter-btn" onclick="filterProfessionals(this,'jardinagem')">🌿 Jardinagem</button>
+          <button class="filter-btn" onclick="filterProfessionals(this,'programador')">💻 Programador</button>
+          <button class="filter-btn" onclick="filterProfessionals(this,'consultoria')">💼 Consultoria</button>
+          <button class="filter-btn" onclick="filterProfessionals(this,'limpeza')">🏠 Limpeza</button>
+        </div>
+
+        <div class="results-grid" id="mainResultsGrid" data-reveal data-delay="200"></div>
+
+        <div class="map-view-container" id="mapViewContainer" style="display:none;" data-reveal data-delay="200">
+          <div class="map-placeholder">
+            <svg width="100%" height="100%" preserveAspectRatio="none" style="background:var(--bg-subtle)">
+               <circle cx="20%" cy="30%" r="10" fill="rgba(249,115,22,.2)" stroke="var(--orange)" stroke-width="2"/>
+               <circle cx="20%" cy="30%" r="4" fill="var(--orange)"/>
+               <circle cx="50%" cy="50%" r="14" fill="rgba(249,115,22,.4)" stroke="var(--orange)" stroke-width="2"/>
+               <circle cx="50%" cy="50%" r="5" fill="var(--orange)"/>
+               <circle cx="75%" cy="40%" r="10" fill="rgba(249,115,22,.2)" stroke="var(--orange)" stroke-width="2"/>
+               <circle cx="75%" cy="40%" r="4" fill="var(--orange)"/>
+            </svg>
+            <div class="map-overlay-msg">Integração com Google Maps ativada para sua região.</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+</div><div id="page-planos" class="page">
+  <div style="padding-top:100px;min-height:100vh;background:var(--bg)">
+    <div class="container">
+      <div class="sec-header" data-reveal>
+        <div class="sec-label">Modelo de Negócio</div>
+        <h2 class="sec-title">Cresça no seu ritmo.</h2>
+        <p class="sec-sub">Escolha o plano ideal para destacar o seu perfil e automatizar suas vendas.</p>
+      </div>
+
+      <div class="plans-grid">
+        <div class="plan-card" data-reveal>
+          <div class="plan-name">Starter</div>
+          <div class="plan-price">Grátis</div>
+          <p class="plan-desc">Para quem está começando e quer testar a plataforma.</p>
+          <ul class="plan-features">
+            <li>✓ Perfil básico público</li>
+            <li>✓ Receber orçamentos</li>
+            <li>✓ Avaliações de clientes</li>
+            <li class="disabled">✗ Respostas de IA</li>
+            <li class="disabled">✗ Destaque nas buscas locais</li>
+          </ul>
+          <button class="btn btn-outline" style="width:100%" data-page="cadastro">Criar conta grátis</button>
+        </div>
+
+        <div class="plan-card featured" data-reveal data-delay="100">
+          <div class="plan-badge">Mais Popular</div>
+          <div class="plan-name text-grad">Pro IA</div>
+          <div class="plan-price">R$ 49<span>/mês</span></div>
+          <p class="plan-desc">Automação total para o profissional que quer escalar.</p>
+          <ul class="plan-features">
+            <li>✓ <strong>Tudo do Starter</strong></li>
+            <li>✓ Criação de perfil via IA</li>
+            <li>✓ Respostas automáticas 24/7</li>
+            <li>✓ Destaque nas buscas locais</li>
+            <li>✓ Precificação inteligente</li>
+          </ul>
+          <button class="btn btn-primary" style="width:100%" data-page="cadastro">Assinar Pro</button>
+        </div>
+
+        <div class="plan-card" data-reveal data-delay="200">
+          <div class="plan-name">Agência</div>
+          <div class="plan-price">R$ 149<span>/mês</span></div>
+          <p class="plan-desc">Para equipes e empresas com múltiplos profissionais.</p>
+          <ul class="plan-features">
+            <li>✓ Perfis ilimitados</li>
+            <li>✓ Dashboard de métricas avançado</li>
+            <li>✓ Anúncio de vagas ativo</li>
+            <li>✓ API e integrações</li>
+            <li>✓ Suporte prioritário</li>
+          </ul>
+          <button class="btn btn-outline" style="width:100%" data-page="cadastro">Falar com vendas</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><div id="page-oferecer" class="page">
+  <div style="padding-top:68px;min-height:100vh;background:var(--bg)">
+    <section style="padding:80px 0">
+      <div class="container">
+        <div class="sec-header" data-reveal>
+          <div class="sec-label">Para profissionais</div>
+          <h2 class="sec-title">Ofereça seus serviços e cresça.</h2>
+          <p class="sec-sub">Crie seu perfil, deixe a IA trabalhar por você e conquiste mais clientes.</p>
+        </div>
+
+        <div style="max-width:680px;margin:0 auto" data-reveal data-delay="100">
+          <div class="profile-section">
+            <h3>🤖 Assistente IA — Criação de Perfil</h3>
+            <div style="background:var(--orange-mid);border:1px solid rgba(249,115,22,.2);border-radius:12px;padding:18px 20px;margin-bottom:20px">
+              <p style="font-size:14px;color:var(--orange2);font-weight:600;margin-bottom:4px">IA ativa</p>
+              <p style="font-size:13.5px;color:var(--text2)">Descreva seu trabalho e a IA cria seu perfil automaticamente com o melhor texto para atrair clientes.</p>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label">Qual é a sua profissão?</label>
+              <input id="profInput" class="form-input" type="text" placeholder="Ex: Eletricista, Designer, Psicólogo..."/>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Descreva o que você faz (a IA vai melhorar):</label>
+              <textarea id="descInput" class="form-input" rows="4" placeholder="Ex: Sou eletricista com 8 anos de experiência, faço instalações residenciais e comerciais..."></textarea>
+              
+              <button id="btnImproveAI" class="btn-ai-improve" type="button">
+                 <span class="ai-stars">✨</span> Deixe que a IA melhore isso
+              </button>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Anos de experiência</label>
+                <input class="form-input" type="number" placeholder="Ex: 5"/>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Cidade / Estado</label>
+                <input class="form-input" type="text" placeholder="Ex: São Paulo, SP"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Valor médio por serviço</label>
+              <input class="form-input" type="text" placeholder="Ex: R$ 150 a R$ 400"/>
+            </div>
+            <button class="btn btn-primary btn-lg" style="width:100%;margin-top:8px" onclick="showToast('✨','Perfil criado com IA!','Seu perfil profissional foi gerado automaticamente.')">
+              ✦ Criar perfil com IA
+            </button>
+          </div>
+
+          <div class="benefits-grid" style="grid-template-columns:1fr 1fr;margin-top:24px">
+            <div class="benefit-card" style="padding:22px 18px">
+              <div class="benefit-icon">🚀</div>
+              <div class="benefit-num" style="font-size:22px">+300%</div>
+              <h3 class="benefit-ttl" style="font-size:14px">Mais clientes</h3>
+            </div>
+            <div class="benefit-card" style="padding:22px 18px">
+              <div class="benefit-icon">⚡</div>
+              <div class="benefit-num" style="font-size:22px">24/7</div>
+              <h3 class="benefit-ttl" style="font-size:14px">IA trabalhando</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div><div id="page-empresas" class="page">
+  <div style="padding-top:68px;min-height:100vh;background:var(--bg)">
+    <section class="sec-companies">
+      <div class="container">
+        <div class="sec-header" data-reveal>
+          <div class="sec-label">Empresas</div>
+          <h2 class="sec-title">Anuncie vagas e contrate talentos.</h2>
+          <p class="sec-sub">Conecte sua empresa aos melhores profissionais locais com rapidez e tecnologia.</p>
+        </div>
+
+        <div style="display:flex;gap:12px;justify-content:center;margin-bottom:48px" data-reveal data-delay="100">
+          <button class="btn btn-primary btn-lg" onclick="showToast('🏢','Vaga publicada!','Sua vaga foi anunciada para profissionais próximos.')">+ Anunciar vaga</button>
+          <button class="btn btn-outline btn-lg">Ver candidatos</button>
+        </div>
+
+        <div class="job-grid" id="jobGrid" data-reveal data-delay="150"></div>
+      </div>
+    </section>
+  </div>
+</div><div id="page-perfil" class="page">
+  <div class="profile-wrap">
+    <section class="profile-hero">
+      <div class="container">
+        <div class="profile-top">
+          <div class="profile-av-big" id="profileAvatar" style="background:linear-gradient(135deg,#667eea,#764ba2)">RS</div>
+          <div style="flex:1">
+            <h1 class="profile-name" id="profileName">Ricardo Silva</h1>
+            <p class="profile-role" id="profileRole">Eletricista Residencial e Comercial</p>
+            <div class="profile-metas">
+              <span class="profile-meta-item">⭐ <strong id="profileRating">4.9</strong> (127 avaliações)</span>
+              <span class="profile-meta-item">📍 <span id="profileDist">1.2 km de você</span></span>
+              <span class="profile-meta-item">⚡ Responde em <span id="profileResp">5 min</span></span>
+              <span class="profile-meta-item">🏆 <span id="profileExp">8 anos de experiência</span></span>
+            </div>
+            <div style="margin-top:10px">
+              <span class="prof-badge">✓ Verificado YOUWORK</span>
+            </div>
+            <div class="profile-actions">
+              <button class="btn btn-primary btn-md" onclick="openScheduleModal()">Agendar / Contratar</button>
+              <button class="btn btn-outline btn-md" onclick="openUserChat()">Conversar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile-body">
+      <div class="container">
+        <div class="profile-grid">
+          <div>
+            <div class="profile-section">
+              <h3>Sobre</h3>
+              <p class="profile-bio" id="profileBio">Profissional com mais de 8 anos de experiência em instalações elétricas residenciais e comerciais. Especializado em SPDA (para-raios), projetos elétricos e manutenção preventiva. Trabalho com qualidade, pontualidade e segurança garantida.</p>
+            </div>
+
+            <div class="profile-section">
+              <h3>Especializações</h3>
+              <div id="profileSkills">
+                <span class="skill-tag">Instalação elétrica</span>
+                <span class="skill-tag">SPDA / Para-raios</span>
+                <span class="skill-tag">Projetos elétricos</span>
+                <span class="skill-tag">Manutenção preventiva</span>
+                <span class="skill-tag">Automação residencial</span>
+                <span class="skill-tag">Laudos técnicos</span>
+              </div>
+            </div>
+
+            <div class="profile-section">
+              <h3>Avaliações</h3>
+              <div class="profile-section" id="nova-avaliacao">
+  <h3>Deixe sua avaliação</h3>
+  <div class="form-group">
+    <label class="form-label">Sua nota:</label>
+    <div class="star-rating" id="starRating">
+      <span class="star" data-value="1">★</span>
+      <span class="star" data-value="2">★</span>
+      <span class="star" data-value="3">★</span>
+      <span class="star" data-value="4">★</span>
+      <span class="star" data-value="5">★</span>
+    </div>
+  </div>
+  <div class="form-group">
+    <textarea id="reviewText" class="form-input" rows="3" placeholder="Como foi o serviço?"></textarea>
+  </div>
+  <button class="btn btn-primary" onclick="submitReview()">Enviar Avaliação</button>
+</div>
+              <div class="review-item">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Serviço impecável, chegou no horário, resolveu o problema rapidamente e ainda me deu dicas de segurança."</p>
+                <div class="review-auth">— Ana Paula, São Paulo · há 3 dias</div>
+              </div>
+              <div class="review-item">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Muito profissional, explicou tudo que estava fazendo. Recomendo sem hesitar."</p>
+                <div class="review-auth">— Carlos M., São Paulo · há 1 semana</div>
+              </div>
+              <div class="review-item">
+                <div class="review-stars">★★★★☆</div>
+                <p class="review-text">"Ótimo serviço. Ficou apenas um pequeno detalhe de acabamento que foi resolvido na revisita."</p>
+                <div class="review-auth">— Fernanda L., São Paulo · há 2 semanas</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="profile-section">
+              <h3>Reputação</h3>
+              <div style="margin-bottom:14px">
+                <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text2);margin-bottom:6px">
+                  <span>Pontualidade</span><strong>5.0</strong>
+                </div>
+                <div class="level-bar"><div class="level-fill" style="width:100%"></div></div>
+              </div>
+              <div style="margin-bottom:14px">
+                <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text2);margin-bottom:6px">
+                  <span>Qualidade</span><strong>4.9</strong>
+                </div>
+                <div class="level-bar"><div class="level-fill" style="width:98%"></div></div>
+              </div>
+              <div style="margin-bottom:14px">
+                <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text2);margin-bottom:6px">
+                  <span>Comunicação</span><strong>4.8</strong>
+                </div>
+                <div class="level-bar"><div class="level-fill" style="width:96%"></div></div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text2);margin-bottom:6px">
+                  <span>Custo-benefício</span><strong>4.9</strong>
+                </div>
+                <div class="level-bar"><div class="level-fill" style="width:98%"></div></div>
+              </div>
+            </div>
+
+            <div class="profile-section">
+              <h3>Disponibilidade</h3>
+              <div style="display:flex;align-items:center;gap:8px;font-size:13.5px;color:#059669;font-weight:600;margin-bottom:12px">
+                <span style="width:8px;height:8px;border-radius:50%;background:#10B981;display:block;box-shadow:0 0 6px rgba(16,185,129,.5)"></span>
+                Disponível agora
+              </div>
+              <p style="font-size:13px;color:var(--text3)">Segunda a sábado · 7h às 19h</p>
+            </div>
+
+            <div class="profile-section">
+              <h3>Serviços e Preços</h3>
+              <div style="display:flex;flex-direction:column;gap:10px">
+                <div style="display:flex;justify-content:space-between;font-size:13.5px;border-bottom:1px solid var(--border);padding-bottom:8px">
+                  <span style="color:var(--text2)">Visita técnica</span>
+                  <strong style="color:var(--text1)">R$ 80</strong>
+                </div>
+                <div style="display:flex;justify-content:space-between;font-size:13.5px;border-bottom:1px solid var(--border);padding-bottom:8px">
+                  <span style="color:var(--text2)">Instalação tomada</span>
+                  <strong style="color:var(--text1)">R$ 120</strong>
+                </div>
+                <div style="display:flex;justify-content:space-between;font-size:13.5px;border-bottom:1px solid var(--border);padding-bottom:8px">
+                  <span style="color:var(--text2)">Quadro de luz</span>
+                  <strong style="color:var(--text1)">R$ 250+</strong>
+                </div>
+                <div style="display:flex;justify-content:space-between;font-size:13.5px">
+                  <span style="color:var(--text2)">Projeto elétrico</span>
+                  <strong style="color:var(--text1)">Sob consulta</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div><div id="page-login" class="page">
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-logo">YOU<span>WORK</span></div>
+      <h2 class="auth-title">Bem-vindo de volta</h2>
+      <p class="auth-sub">Entre na sua conta para continuar</p>
+      <div class="form-group">
+        <label class="form-label">E-mail</label>
+        <input class="form-input" type="email" placeholder="seu@email.com"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Senha</label>
+        <input class="form-input" type="password" placeholder="••••••••"/>
+      </div>
+      <button class="btn btn-primary auth-btn" onclick="showToast('✅','Login realizado!','Bem-vindo de volta à YOUWORK.')">Entrar</button>
+      <p class="auth-foot">Não tem conta? <a href="#cadastro" data-page="cadastro">Cadastre-se grátis</a></p>
+    </div>
+  </div>
+</div>
+
+<div id="page-cadastro" class="page">
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="auth-logo">YOU<span>WORK</span></div>
+      <h2 class="auth-title">Crie sua conta</h2>
+      <p class="auth-sub">Comece gratuitamente em menos de 2 minutos</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Nome</label>
+          <input class="form-input" type="text" placeholder="Seu nome"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Sobrenome</label>
+          <input class="form-input" type="text" placeholder="Sobrenome"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">E-mail</label>
+        <input class="form-input" type="email" placeholder="seu@email.com"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Senha</label>
+        <input class="form-input" type="password" placeholder="Mínimo 8 caracteres"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Você é:</label>
+        <select class="form-input">
+          <option value="">Selecione...</option>
+          <option>Cliente — Quero contratar serviços</option>
+          <option>Profissional — Quero oferecer serviços</option>
+          <option>Empresa — Quero contratar talentos</option>
+        </select>
+      </div>
+      <button class="btn btn-primary auth-btn" onclick="showToast('🎉','Conta criada!','Bem-vindo à YOUWORK! Complete seu perfil.')">Criar conta grátis</button>
+      <p class="auth-foot">Já tem conta? <a href="#login" data-page="login">Entrar</a></p>
+    </div>
+  </div>
+</div>
+
+<div id="page-dashboard" class="page">
+  <div class="dash-wrap">
+    <aside class="dash-sidebar">
+      <div style="font-family:var(--font-head);font-size:16px;font-weight:800;color:var(--text1);letter-spacing:-.4px;margin-bottom:28px;padding:0 14px">YOU<span style="color:var(--orange)">WORK</span></div>
+      <nav class="dash-nav">
+        <a href="#" class="active">📊 Visão geral</a>
+        <a href="#">👤 Meu perfil</a>
+        <a href="#">📋 Contratos</a>
+        <a href="#">⭐ Avaliações</a>
+        <a href="#">🤖 IA Assistente</a>
+        <a href="#">💳 Pagamentos</a>
+        <a href="#">📈 Relatórios</a>
+        <a href="#">⚙️ Configurações</a>
+      </nav>
+    </aside>
+    <main class="dash-main">
+      <h1 class="dash-title">Olá, Ricardo 👋</h1>
+      <div class="dash-stats">
+        <div class="dash-stat" data-reveal>
+          <div class="ds-num">R$4.8k</div>
+          <div class="ds-lbl">Esta semana</div>
+          <div class="ds-chg">↑ +24% vs semana passada</div>
+        </div>
+        <div class="dash-stat" data-reveal data-delay="80">
+          <div class="ds-num">14</div>
+          <div class="ds-lbl">Novos contratos</div>
+          <div class="ds-chg">↑ +6 esta semana</div>
+        </div>
+        <div class="dash-stat" data-reveal data-delay="160">
+          <div class="ds-num">4.9</div>
+          <div class="ds-lbl">Avaliação média ⭐</div>
+          <div class="ds-chg">↑ Acima da média</div>
+        </div>
+        <div class="dash-stat" data-reveal data-delay="240">
+          <div class="ds-num">+340%</div>
+          <div class="ds-lbl">Visualizações do perfil</div>
+          <div class="ds-chg">↑ IA em ação</div>
+        </div>
+      </div>
+
+      <div class="profile-section" data-reveal>
+        <h3>🤖 IA Assistente — Sugestões para hoje</h3>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div style="background:var(--orange-mid);border:1px solid rgba(249,115,22,.2);border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:12px">
+            <span style="font-size:20px">⚡</span>
+            <div style="flex:1"><div style="font-size:13.5px;font-weight:600;color:var(--text1);margin-bottom:2px">3 solicitações pendentes</div><div style="font-size:12.5px;color:var(--text3)">Responder agora aumenta sua taxa de conversão em 40%</div></div>
+            <button class="btn btn-primary btn-sm" onclick="showToast('📨','Respostas enviadas!','IA respondeu as 3 solicitações automaticamente.')">Responder com IA</button>
+          </div>
+          <div style="background:var(--bg-subtle);border:1px solid var(--border);border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:12px">
+            <span style="font-size:20px">📊</span>
+            <div style="flex:1"><div style="font-size:13.5px;font-weight:600;color:var(--text1);margin-bottom:2px">Atualizar preços sugeridos</div><div style="font-size:12.5px;color:var(--text3)">Mercado local subiu 12% — ajuste recomendado</div></div>
+            <button class="btn btn-outline btn-sm" onclick="showToast('💰','Preços atualizados!','IA ajustou seus valores de acordo com o mercado.')">Aplicar</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div class="schedule-modal-overlay" id="scheduleModal">
+  <div class="schedule-modal-content">
+    <button class="sm-close" onclick="closeScheduleModal()">✕</button>
+    <div class="sm-header">
+      <h3 class="sm-title">Agendar Serviço</h3>
+      <p class="sm-sub">Selecione o serviço e o melhor horário.</p>
+    </div>
+    <div class="sm-body">
+      <label class="sm-label">Escolha o serviço</label>
+      <select class="sm-select">
+        <option>Visita Técnica - R$ 80</option>
+        <option>Instalação Padrão - R$ 150</option>
+        <option>Orçamento Específico - A Combinar</option>
+      </select>
+      <label class="sm-label" style="margin-top:16px;">Selecione o dia</label>
+      <div class="sm-days">
+        <button class="sm-day active">Hoje</button>
+        <button class="sm-day">Amanhã</button>
+        <button class="sm-day">Segunda</button>
+      </div>
+      <label class="sm-label" style="margin-top:16px;">Selecione o horário</label>
+      <div class="sm-times">
+        <button class="sm-time">09:00</button>
+        <button class="sm-time active">10:30</button>
+        <button class="sm-time">14:00</button>
+        <button class="sm-time">16:30</button>
+      </div>
+      <button class="btn btn-primary" style="width:100%;margin-top:24px" onclick="confirmSchedule()">Confirmar Agendamento</button>
+    </div>
+  </div>
+</div>
+
+<div class="user-chat-window" id="userChatWindow">
+  <div class="uc-header">
+    <div class="uc-av" id="ucAvatar">RS</div>
+    <div class="uc-info">
+      <strong id="ucName">Ricardo Silva</strong>
+      <span>Online agora</span>
+    </div>
+    <button class="uc-close" onclick="closeUserChat()">✕</button>
+  </div>
+  <div class="uc-body" id="ucBody">
+    <div class="uc-msg uc-them">Olá! Vi que você acessou meu perfil. Como posso ajudar com o seu projeto hoje?</div>
+  </div>
+  <div class="uc-input">
+    <input type="text" id="ucInput" placeholder="Digite sua mensagem..."/>
+    <button id="ucSend">Enviar</button>
+  </div>
+</div>
+
+<div class="ai-chatbot-wrapper">
+  <button class="ai-chat-btn" id="aiChatBtn" aria-label="Abrir chat IA">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.64.405 3.18 1.11 4.54L2 22l5.46-1.11C8.82 21.595 10.36 22 12 22c5.523 0 10-4.477 10-10S17.523 2 12 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div class="ai-chat-window" id="aiChatWindow">
+    <div class="ai-chat-header">
+      <strong>Assistente YOUWORK</strong>
+      <button id="aiChatClose">✕</button>
+    </div>
+    <div class="ai-chat-body" id="aiChatBody">
+      <div class="ai-msg ai-bot">Olá! Posso ajudar a encontrar um profissional rápido ou estruturar o seu perfil?</div>
+    </div>
+    <div class="ai-chat-input-area">
+      <input type="text" id="aiChatInput" placeholder="Ex: Preciso de um eletricista..."/>
+      <button id="aiChatSend">►</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="globalToast" role="alert" aria-live="polite">
+  <span class="toast-icon" id="toastIcon">✅</span>
+  <div>
+    <strong id="toastTitle">Sucesso!</strong>
+    <span id="toastMsg">Ação realizada com sucesso.</span>
+  </div>
+  <div class="toast-bar"></div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand"><div class="footer-logo">YOU<span>WORK</span></div><p class="footer-tag">O futuro dos serviços locais.</p></div>
+    <div class="footer-copy">© 2026 YOUWORK. Todos os direitos reservados.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
